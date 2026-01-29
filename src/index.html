@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>LUMINA | Velas Aromáticas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h1 class="logo">LUMINA</h1>
+  <div class="menu">
+    <button onclick="showSection('inicio')">Inicio</button>
+    <button onclick="showSection('coleccion')">Colección</button>
+    <button onclick="showSection('proceso')">Proceso</button>
+    <button onclick="showSection('aromas')">Aromas</button>
+    <button onclick="showSection('contacto')">Contacto</button>
+  </div>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio" class="page active">
+  <div class="content">
+    <h2>Velas Aromáticas Artesanales</h2>
+    <p>Creamos velas que transforman espacios en experiencias sensoriales.</p>
+    <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59" alt="Vela aromática">
+    <button class="primary" onclick="showSection('coleccion')">Explorar colección</button>
+  </div>
+</section>
+
+<!-- COLECCIÓN -->
+<section id="coleccion" class="page">
+  <div class="content">
+    <h2>Nuestra Colección</h2>
+    <p>Cada vela está pensada para un momento especial.</p>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1585238342028-4bbc9f6b8c88">
+        <h3>Lavanda</h3>
+        <p>Relajación profunda y descanso.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1611078489935-0cb964de46d6">
+        <h3>Vainilla</h3>
+        <p>Calidez y armonía.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1602526216431-58c2b4b5dc61">
+        <h3>Cítricos</h3>
+        <p>Energía y frescura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section id="proceso" class="page">
+  <div class="content">
+    <h2>Nuestro Proceso</h2>
+    <p>Elaboramos cada vela a mano con ingredientes naturales.</p>
+
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/2q5p6r2zj6k"
+        title="Proceso de velas"
+        frameborder="0"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- AROMAS -->
+<section id="aromas" class="page">
+  <div class="content">
+    <h2>Aromaterapia</h2>
+    <p>Los aromas influyen directamente en el estado de ánimo.</p>
+
+    <ul class="list">
+      <li>🌿 Lavanda: reduce el estrés</li>
+      <li>🍊 Naranja: mejora el ánimo</li>
+      <li>🌸 Jazmín: equilibra emociones</li>
+      <li>🍯 Vainilla: sensación de hogar</li>
+    </ul>
+
+    <img src="https://images.unsplash.com/photo-1505577058444-a3dab90d4253">
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="page">
+  <div class="content">
+    <h2>Contáctanos</h2>
+    <p>Realizamos pedidos personalizados para regalos y eventos.</p>
+
+    <button class="primary" onclick="mostrarMensaje()">Solicitar información</button>
+    <p id="mensaje"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 LUMINA | Velas Aromáticas</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
